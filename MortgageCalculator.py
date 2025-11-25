@@ -18,3 +18,10 @@ number_of_payments = loan_length * 12
 # n = Number of Payments
 
 monthly_payment = loan_amount * (monthly_interest_rate * (1 + monthly_interest_rate) ** number_of_payments) / ((1 + monthly_interest_rate) ** number_of_payments - 1)
+
+# Returning print statements with info for the user
+print(f"You're monthly payment will be ${monthly_payment:.2f}")
+total_paid = monthly_payment * number_of_payments
+print(f"You're total amount paid will be ${total_paid:.2f}")
+total_interest_paid = total_paid - loan_amount
+print(f"By the end of your loan you will have paid ${total_interest_paid:.2f} in interest.")
